@@ -1,8 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<model ref="r:6a47e1fc-fe5e-402e-a149-33253c7b9739(my.solution.model_with_file_per_root_persistence)" content="root">
+<model ref="r:6a47e1fc-fe5e-402e-a149-33253c7b9739(my.solution.model_with_file_per_root_persistence)">
   <persistence version="9" />
+  <languages>
+    <devkit ref="40e6fa9e-287c-423c-9ce4-ff0915a11df2(my.devkit)" />
+  </languages>
   <imports>
-    <import index="lktc" ref="5a9ccb4c-d683-45a8-bc1d-ecfdfb8366f0/java:gnu.trove(gnu.trove/)" implicit="true" />
+    <import index="lktc" ref="5a9ccb4c-d683-45a8-bc1d-ecfdfb8366f0/java:gnu.trove(gnu.trove/)" />
   </imports>
   <registry>
     <language id="f3061a53-9226-4cc5-a443-f952ceaf5816" name="jetbrains.mps.baseLanguage">
@@ -58,6 +61,10 @@
       </node>
     </node>
     <node concept="3Tm1VV" id="kw_$T6$Gug" role="1B3o_S" />
+  </node>
+  <node concept="312cEu" id="kw_$T6$Igo">
+    <property role="TrG5h" value="NewRootNodeInFilePerRootPersistence" />
+    <node concept="3Tm1VV" id="kw_$T6$Igp" role="1B3o_S" />
   </node>
 </model>
 
