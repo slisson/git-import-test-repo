@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <dev-kit name="my.devkit" uuid="40e6fa9e-287c-423c-9ce4-ff0915a11df2">
   <exported-language name="95dcc83d-7fad-44e8-9994-1ed13a0c7a59(my.language)" />
+  <exported-language name="774bf8a0-62e5-41e1-af63-f4812e60e48b(jetbrains.mps.baseLanguage.checkedDots)" />
   <extendedDevKits>
     <extendedDevKit>fbc25dd2-5da4-483a-8b19-70928e1b62d7(jetbrains.mps.devkit.general-purpose)</extendedDevKit>
   </extendedDevKits>
