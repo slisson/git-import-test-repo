@@ -2,7 +2,8 @@
 <model ref="r:6a47e1fc-fe5e-402e-a149-33253c7b9739(my.solution.model_with_file_per_root_persistence)">
   <persistence version="9" />
   <languages>
-    <devkit ref="40e6fa9e-287c-423c-9ce4-ff0915a11df2(my.devkit)" />
+    <use id="95dcc83d-7fad-44e8-9994-1ed13a0c7a59" name="my.language" version="0" />
+    <devkit ref="fbc25dd2-5da4-483a-8b19-70928e1b62d7(jetbrains.mps.devkit.general-purpose)" />
   </languages>
   <imports>
     <import index="lktc" ref="5a9ccb4c-d683-45a8-bc1d-ecfdfb8366f0/java:gnu.trove(gnu.trove/)" />

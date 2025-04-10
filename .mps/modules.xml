@@ -2,7 +2,6 @@
 <project version="4">
   <component name="MPSProject">
     <projectModules>
-      <modulePath path="$PROJECT_DIR$/devkits/my.devkit/my.devkit.devkit" folder="" />
       <modulePath path="$PROJECT_DIR$/languages/my.language.runtime/my.language.runtime.msd" folder="" />
       <modulePath path="$PROJECT_DIR$/languages/my.language.sandbox/my.language.sandbox.msd" folder="" />
       <modulePath path="$PROJECT_DIR$/languages/my.language/my.language.mpl" folder="" />
