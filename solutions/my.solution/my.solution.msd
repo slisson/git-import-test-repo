@@ -10,6 +10,9 @@
       <classes generated="true" path="${module}/classes_gen" />
     </facet>
   </facets>
+  <dependencies>
+    <dependency reexport="false">5a9ccb4c-d683-45a8-bc1d-ecfdfb8366f0(gnu.trove)</dependency>
+  </dependencies>
   <languageVersions>
     <language slang="l:f3061a53-9226-4cc5-a443-f952ceaf5816:jetbrains.mps.baseLanguage" version="12" />
     <language slang="l:fd392034-7849-419d-9071-12563d152375:jetbrains.mps.baseLanguage.closures" version="0" />
@@ -26,6 +29,7 @@
     <language slang="l:95dcc83d-7fad-44e8-9994-1ed13a0c7a59:my.language" version="0" />
   </languageVersions>
   <dependencyVersions>
+    <module reference="5a9ccb4c-d683-45a8-bc1d-ecfdfb8366f0(gnu.trove)" version="0" />
     <module reference="a1105016-8952-47b8-ae9b-d8b1e7bc2cfb(my.solution)" version="0" />
   </dependencyVersions>
 </solution>
