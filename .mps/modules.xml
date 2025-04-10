@@ -6,6 +6,7 @@
       <modulePath path="$PROJECT_DIR$/languages/my.language.runtime/my.language.runtime.msd" folder="" />
       <modulePath path="$PROJECT_DIR$/languages/my.language.sandbox/my.language.sandbox.msd" folder="" />
       <modulePath path="$PROJECT_DIR$/languages/my.language/my.language.mpl" folder="" />
+      <modulePath path="$PROJECT_DIR$/solutions/my.solution.added.on.feature.branch.b/my.solution.added.on.feature.branch.b.msd" folder="" />
       <modulePath path="$PROJECT_DIR$/solutions/my.solution/my.solution.msd" folder="" />
     </projectModules>
   </component>
