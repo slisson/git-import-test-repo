@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<model ref="r:6a47e1fc-fe5e-402e-a149-33253c7b9739(my.solution.model_with_file_per_root_persistence)" content="header">
+  <persistence version="9" />
+  <languages>
+    <devkit ref="40e6fa9e-287c-423c-9ce4-ff0915a11df2(my.devkit)" />
+  </languages>
+  <imports />
+</model>
+
