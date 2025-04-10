@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<model ref="r:510951b7-cc98-46d5-92a4-46d3620565ae(my.solution.added.on.feature.branch.b.a_model)">
+<model ref="r:510951b7-cc98-46d5-92a4-46d3620565ae(my.solution.added.on.feature.branch.b.renamed.a_model)">
   <persistence version="9" />
   <languages>
-    <devkit ref="40e6fa9e-287c-423c-9ce4-ff0915a11df2(my.devkit)" />
+    <devkit ref="fbc25dd2-5da4-483a-8b19-70928e1b62d7(jetbrains.mps.devkit.general-purpose)" />
   </languages>
   <imports />
   <registry>
