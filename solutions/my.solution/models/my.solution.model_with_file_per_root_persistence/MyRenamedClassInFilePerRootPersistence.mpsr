@@ -38,7 +38,7 @@
     </language>
   </registry>
   <node concept="312cEu" id="kw_$T6$Guf">
-    <property role="TrG5h" value="MyClass" />
+    <property role="TrG5h" value="MyRenamedClassInFilePerRootPersistence" />
     <node concept="3clFb_" id="kw_$T6$GuQ" role="jymVt">
       <property role="TrG5h" value="f" />
       <node concept="3cqZAl" id="kw_$T6$GuS" role="3clF45" />
