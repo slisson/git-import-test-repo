@@ -13,6 +13,7 @@
   <dependencies>
     <dependency reexport="false">5a9ccb4c-d683-45a8-bc1d-ecfdfb8366f0(gnu.trove)</dependency>
     <dependency reexport="false">a2a265a0-d1c9-43db-b9aa-247e6193d713(my.solution.added.on.feature.branch.b.renamed)</dependency>
+    <dependency reexport="false">6354ebe7-c22a-4a0f-ac54-50b52ab9b065(JDK)</dependency>
   </dependencies>
   <languageVersions>
     <language slang="l:f3061a53-9226-4cc5-a443-f952ceaf5816:jetbrains.mps.baseLanguage" version="12" />
